@@ -172,7 +172,7 @@ items:
     file: content/en/pages/admissions/scholarships/_index.html
   - title: Application Portal
     slug: application-portal
-    target: https://inscription.unige.ch/en-US/signin?ReturnUrl=%2Fen-US%2Fapply-to-edition%2F%3Fid%3DMIDS26
+    target: https://inscription.unige.ch/en-US/signin?ReturnUrl=%2Fen-US%2Fapply-to-edition%2F%3Fid%3DMIDS27
     kind: url
     new_tab: true
     children: []
@@ -183,7 +183,7 @@ items:
   - "/admissions/scholarships/"
   - "/admissions/the-mids-advantage/"
   - "/admissions/tuition-financial-planning/"
-  - https://inscription.unige.ch/en-US/signin?ReturnUrl=%2Fen-US%2Fapply-to-edition%2F%3Fid%3DMIDS26
+  - https://inscription.unige.ch/en-US/signin?ReturnUrl=%2Fen-US%2Fapply-to-edition%2F%3Fid%3DMIDS27
   path: "/pages/admissions"
   file: content/en/pages/admissions/_index.html
 - title: Community
